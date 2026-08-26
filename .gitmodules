@@ -1,0 +1,3 @@
+[submodule "extern/core"]
+	path = extern/core
+	url = https://github.com/witchcraft2001/sprinter_unet_libs_core.git
